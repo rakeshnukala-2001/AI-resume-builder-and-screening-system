@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+/* Main Container */
+
+.success-container {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 30px;
+}
+
+/* Main Card */
+
+.success-card {
+  width: 100%;
+
+  max-width: 1100px;
+
+  min-height: 600px;
+
+  background: #ffffff;
+
+  border-radius: 25px;
+
+  display: flex;
+
+  align-items: stretch;
+
+  justify-content: space-between;
+
+  gap: 50px;
+
+  padding: 40px;
+}
+
+/* Left Image */
+
+.login-image {
+  width: 52%;
+
+  min-height: 500px;
+
+  height: 100%;
+
+  object-fit: contain;
+}
+
+/* Right Content */
+
+.content-section {
+  width: 40%;
+
+  min-height: 450px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  text-align: center;
+}
+
+/* Success Icon */
+
+.success-icon {
+  width: 90px;
+
+  height: 90px;
+
+  margin: 0 auto 25px;
+
+  border-radius: 50%;
+
+  background: #2563eb;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: white;
+
+  font-size: 50px;
+}
+
+/* Headings */
+
+.success-card h1 {
+  font-size: 28px;
+
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 12px;
+}
+
+.success-card h2 {
+  font-size: 18px;
+
+  font-weight: 600;
+
+  color: #111827;
+
+  margin-bottom: 18px;
+}
+
+/* Description */
+
+.subtitle {
+  font-size: 15px;
+
+  color: #6b7280;
+
+  line-height: 1.6;
+
+  margin-bottom: 35px;
+}
+
+/* Security Card */
+
+.security-card {
+  width: 95%;
+
+  background: #2563eb;
+
+  border-radius: 16px;
+
+  padding: 14px 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  text-align: left;
+}
+
+/* Protection Icon */
+
+.shield {
+  width: 60px;
+
+  height: 60px;
+
+  background: white;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #2563eb;
+
+  font-size: 28px;
+
+  flex-shrink: 0;
+}
+
+/* Security Text */
+
+.security-info {
+  margin-left: 5px;
+}
+
+.security-info h3 {
+  color: white;
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  margin-bottom: 15px;
+}
+
+.security-info p {
+  color: white;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  margin: 3px 0;
+}
+
+/* Remove Button */
+
+.dashboard-btn {
+  display: none;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .success-card {
+    flex-direction: column;
+
+    min-height: auto;
+
+    padding: 30px 20px;
+  }
+
+  .login-image {
+    width: 80%;
+
+    min-height: auto;
+  }
+
+  .content-section {
+    width: 100%;
+
+    min-height: auto;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .success-container {
+    padding: 15px;
+  }
+
+  .success-card {
+    padding: 25px 15px;
+  }
+
+  .login-image {
+    width: 90%;
+  }
+
+  .success-icon {
+    width: 75px;
+
+    height: 75px;
+
+    font-size: 38px;
+  }
+
+  .success-card h1 {
+    font-size: 24px;
+  }
+
+  .success-card h2 {
+    font-size: 17px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .security-card {
+    padding: 14px;
+  }
+
+  .shield {
+    width: 50px;
+
+    height: 50px;
+
+    font-size: 22px;
+  }
+
+  .security-info h3 {
+    font-size: 16px;
+  }
+
+  .security-info p {
+    font-size: 12px;
+  }
+}
